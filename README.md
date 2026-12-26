@@ -71,9 +71,9 @@ word for the output.
   — an interactive demonstration you can run yourself, no numbers to send anyone.
 - [Machine-checked proofs](https://github.com/vasilisnasopoulos/vortex-dse-cslot-proofs)
   — TLAPS, exactly-once admission, unbounded over N. Run `tlapm` yourself.
-- [Specification and testnet](https://vasilisnasopoulos.github.io/)
+- [My website](https://vasilisnasopoulos.github.io/)
 
 ---
 
 Vortex DSE — deterministic ordering, machine-checked exactly-once (TLA⁺/TLAPS),
-measured at the 2×RTT floor across 13 countries.
+run on 13 nodes in 13 countries with one state hash.
